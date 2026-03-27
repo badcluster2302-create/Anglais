@@ -1,0 +1,101 @@
+/* GLOBAL */
+body {
+    font-family: 'Segoe UI', 'Inter', Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+    color: #1f2937;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* SECTION CARD */
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* TITLES */
+h1 {
+    margin-bottom: 10px;
+    color: #1f2937; /* gris très foncé pour lisibilité */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+h2 {
+    margin-top: 25px;
+    color: #1e3a8a; /* bleu foncé pour contraste */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2); /* lisibilité sur fond clair */
+}
+
+h3 {
+    margin-top: 20px;
+    color: #1e40af; /* bleu un peu plus foncé que h2 */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.15);
+}
+
+/* ARGUMENT */
+.argument {
+    background: #eef2ff;
+    padding: 15px;
+    border-left: 5px solid #3b82f6;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* EXAMPLE */
+.example {
+    background: #ecfdf5;
+    padding: 15px;
+    border-left: 5px solid #10b981;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* LIST */
+ul {
+    padding-left: 20px;
+}
+
+/* MENU */
+nav {
+    text-align: center;
+    margin-top: 15px;
+}
+
+nav a {
+    margin: 10px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* OPTION POUR TITRES SUR PAGE D’ACCUEIL (FACULTATIF) */
+body.homepage h1, 
+body.homepage h2, 
+body.homepage h3 {
+    color: #111827; /* noir/gris très foncé pour lisibilité maximale */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.25);
+}
